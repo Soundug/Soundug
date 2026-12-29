@@ -24,4 +24,4 @@ I'm an M.Sc. **Visual Computing** student at **TU Wien** (graduating Dec 2027). 
 
 ---
 
-📫 [Portfolio](https://soundaryagoski.pages.dev/)
+📫 [LinkedIn](https://www.linkedin.com/in/soundarya567/) · [Portfolio](https://soundaryagoski.pages.dev/)
